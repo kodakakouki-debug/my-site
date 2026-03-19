@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JunsSC（ジュンズサッカークラブ）| 東京都江戸川区の少年サッカークラブ</title>
+    <meta name="description" content="東京都江戸川区の少年サッカークラブ JunsSC（ジュンズサッカークラブ）。地域の子どもたちにサッカーを通じた夢と絆を。2010年創設。">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ヘッダー -->
+    <header class="header" id="header" style="opacity:1;transform:translateY(0);">
+        <div class="header-inner">
+            <div class="logo">
+                <a href="index.html">
+                    <div class="logo-emblem">
+                        <img src="images/emblem.png" alt="JunsSC エンブレム">
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">JunsSC</span>
+                        <span class="logo-sub">ジュンズサッカークラブ</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#about">クラブについて</a></li>
+                    <li><a href="#school">スクール紹介</a></li>
+                    <li><a href="#news">お知らせ</a></li>
+                    <li><a href="#schedule">スケジュール</a></li>
+                    <li><a href="#join">入団案内</a></li>
+                    <li><a href="sponsor.html" class="nav-sponsor">スポンサー募集</a></li>
+                    <li><a href="#contact" class="nav-contact">お問い合わせ</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="メニュー">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="hero" style="opacity:1;transform:translateY(0);">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">⚽ 東京都江戸川区 ／ EST. 2010</div>
+            <h1 class="hero-title">
+                <span class="hero-title-main">サッカーで育つ、</span>
+                <span class="hero-title-sub">夢と仲間と地域の誇り。</span>
+            </h1>
+            <p class="hero-desc">JunsSC（ジュンズサッカークラブ）は、江戸川区を拠点とする少年サッカークラブです。<br>ボールを蹴る喜びと、チームで戦う経験を、地域の子どもたちへ。</p>
+            <div class="hero-btns">
+                <a href="#join" class="btn btn-primary">
+                    <i class="fas fa-futbol"></i> 入団のご案内
+                </a>
+                <a href="sponsor.html" class="btn btn-outline">
+                    <i class="fas fa-handshake"></i> スポンサー募集
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num"><span class="counter-hero" data-target="50">0</span><sup>+</sup></span>
+                    <span class="stat-label">選手数</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num"><span class="counter-hero" data-target="15">0</span><sup>年</sup></span>
+                    <span class="stat-label">の歴史</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num"><span class="counter-hero" data-target="500">0</span><sup>+</sup></span>
+                    <span class="stat-label">卒業生</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- 実績バー（カウンター） -->
+    <section class="stats-bar" style="opacity:1;transform:translateY(0);">
+        <div class="container">
+            <div class="stats-bar-grid">
+                <div class="stats-bar-item">
+                    <span class="stats-bar-num counter" data-target="50" data-suffix="+">0</span>
+                    <span class="stats-bar-label">在籍選手数</span>
+                </div>
+                <div class="stats-bar-item">
+                    <span class="stats-bar-num counter" data-target="500" data-suffix="+">0</span>
+                    <span class="stats-bar-label">累計卒業生数</span>
+                </div>
+                <div class="stats-bar-item">
+                    <span class="stats-bar-num counter" data-target="150" data-suffix="日+">0</span>
+                    <span class="stats-bar-label">年間活動日数</span>
+                </div>
+                <div class="stats-bar-item">
+                    <span class="stats-bar-num counter" data-target="15" data-suffix="年">0</span>
+                    <span class="stats-bar-label">設立からの年数</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- クラブについて -->
+    <section class="about section" id="about" style="opacity:1;transform:translateY(0);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">ABOUT US</span>
+                <h2 class="section-title">クラブについて</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3 class="about-heading">地域に根ざした<br>少年サッカークラブ</h3>
+                    <p class="about-body">JunsSC（ジュンズサッカークラブ）は、2010年に東京都江戸川区で設立された少年サッカークラブです。小学生を対象に、サッカーを通じた心身の成長と、地域コミュニティの絆づくりを大切にしています。</p>
+                    <p class="about-body">「勝つ喜び」だけでなく、「仲間と汗を流す経験」「礼儀や思いやり」を身につけることを理念に掲げ、経験豊富なコーチ陣が子どもたち一人ひとりの個性を伸ばします。</p>
+                    <div class="about-values">
+                        <div class="value-item">
+                            <div class="value-icon"><i class="fas fa-heart"></i></div>
+                            <div class="value-text"><strong>思いやり</strong><span>仲間を大切にする心</span></div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon"><i class="fas fa-bolt"></i></div>
+                            <div class="value-text"><strong>チャレンジ</strong><span>失敗を恐れない姿勢</span></div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon"><i class="fas fa-users"></i></div>
+                            <div class="value-text"><strong>チームワーク</strong><span>一体感を大切に</span></div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="value-text"><strong>地域貢献</strong><span>江戸川区を盛り上げる</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-card-wrap">
+                        <div class="about-card about-card--green">
+                            <i class="fas fa-futbol"></i>
+                            <strong>週3回</strong>
+                            <span>定期練習</span>
+                        </div>
+                        <div class="about-card about-card--blue">
+                            <i class="fas fa-trophy"></i>
+                            <strong>年10試合以上</strong>
+                            <span>公式戦・交流戦</span>
+                        </div>
+                        <div class="about-card about-card--orange">
+                            <i class="fas fa-campground"></i>
+                            <strong>年1回</strong>
+                            <span>サマーキャンプ</span>
+                        </div>
+                        <div class="about-card about-card--red">
+                            <i class="fas fa-graduation-cap"></i>
+                            <strong>小学1〜6年</strong>
+                            <span>全学年募集中</span>
+                        </div>
+                    </div>
+                    <div class="about-stadium">
+                        <div class="stadium-icon">🏟️</div>
+                        <div class="stadium-info">
+                            <strong>練習グラウンド</strong>
+                            <span>江戸川区内 各グラウンド</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 代表挨拶 -->
+    <section class="greeting" id="greeting" style="opacity:1;transform:translateY(0);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">MESSAGE</span>
+                <h2 class="section-title">代表挨拶</h2>
+            </div>
+            <div class="greeting-inner">
+                <div class="greeting-photo">
+                    <div class="greeting-avatar">👤</div>
+                    <div class="greeting-name">田中 潤</div>
+                    <div class="greeting-role">代表 / 監督</div>
+                </div>
+                <div class="greeting-text">
+                    <blockquote>「サッカーは、子どもたちに人生で必要なすべてを教えてくれる。」</blockquote>
+                    <p>JunsSCは2010年に「地域の子どもたちがのびのびとサッカーを楽しめる環境をつくりたい」という想いから設立されました。以来15年、500名を超える卒業生を送り出してきました。</p>
+                    <p>私たちが大切にしているのは、「サッカーが上手くなること」と同じくらい、「人として成長すること」です。試合に勝った喜び、負けた悔しさ、仲間と協力する大切さ──これらはすべて、将来の人生の財産になります。</p>
+                    <p>江戸川区という地域で育つ子どもたちが、このクラブを通じて自信と誇りを持てるよう、スタッフ一同全力でサポートしてまいります。ぜひ一度グラウンドに足を運んでみてください。</p>
+                    <div class="greeting-sig">
+                        <strong>JunsSC 代表 田中 潤</strong>
+                        2010年 江戸川区にて設立
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- スタッフ紹介 -->
+    <section class="staff section" id="staff" style="opacity:1;transform:translateY(0);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">STAFF</span>
+                <h2 class="section-title">スタッフ紹介</h2>
+            </div>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <div class="staff-card-top">
+                        <div class="staff-avatar">👤</div>
+                        <div class="staff-name">田中 潤</div>
+                        <div class="staff-role">代表 / 監督</div>
+                    </div>
+                    <div class="staff-card-body">
+                        <div class="staff-license"><i class="fas fa-certificate"></i>JFA B級ライセンス</div>
+                        <p class="staff-desc">クラブ創設者。子どもたちの個性を引き出す指導を15年間実践。地域のサッカー振興に尽力中。</p>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-card-top">
+                        <div class="staff-avatar">👤</div>
+                        <div class="staff-name">山田 健太</div>
+                        <div class="staff-role">コーチ</div>
+                    </div>
+                    <div class="staff-card-body">
+                        <div class="staff-license"><i class="fas fa-certificate"></i>JFA C級ライセンス</div>
+                        <p class="staff-desc">高学年担当。テクニカルなスキルアップを重点的に指導。選手のやる気を引き出すのが得意。</p>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-card-top">
+                        <div class="staff-avatar">👤</div>
+                        <div class="staff-name">佐藤 美咲</div>
+                        <div class="staff-role">コーチ / GK担当</div>
+                    </div>
+                    <div class="staff-card-body">
+                        <div class="staff-license"><i class="fas fa-certificate"></i>JFA C級ライセンス</div>
+                        <p class="staff-desc">低学年・GK専門担当。丁寧な基礎指導で子どもたちのサッカー好きを育てる。</p>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-card-top">
+                        <div class="staff-avatar">👤</div>
+                        <div class="staff-name">鈴木 大樹</div>
+                        <div class="staff-role">フィジカルコーチ</div>
+                    </div>
+                    <div class="staff-card-body">
+                        <div class="staff-license"><i class="fas fa-certificate"></i>NSCA認定コーチ</div>
+                        <p class="staff-desc">フィジカル・ウォームアップ担当。怪我をしない体づくりと体力向上をサポート。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- スクール紹介 -->
+    <section class="school section" id="school" style="opacity:1;transform:translateY(0);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">SCHOOL</span>
+                <h2 class="section-title">スクール紹介</h2>
+            </div>
+            <div class="school-grid">
+                <!-- ビギナーコース -->
+                <div class="school-card">
+                    <div class="school-card-header school-card-header--beginner">
+                        <div class="school-icon">⭐</div>
+                        <div class="school-name">ビギナーコース</div>
+                        <div class="school-grade">小学1〜2年生</div>
+                    </div>
+                    <div class="school-card-body">
+                        <div class="school-features">
+                            <div class="school-feature"><i class="fas fa-check"></i><span>サッカーの楽しさを体感する入門コース</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>ドリブル・パス・シュートなどの基礎技術</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>チームワークと礼儀を学ぶ</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>未経験者・初心者大歓迎</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>週2回の練習（火・土）</span></div>
+                        </div>
+                        <div class="school-fee">
+                            <span class="school-fee-label">月会費</span>
+                            <span class="school-fee-amount">¥4,000</span>
+                            <span class="school-fee-unit">〜 / 月</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- レギュラーコース -->
+                <div class="school-card">
+                    <div class="school-card-header school-card-header--standard">
+                        <div class="school-icon">⚽</div>
+                        <div class="school-name">レギュラーコース</div>
+                        <div class="school-grade">小学3〜4年生</div>
+                    </div>
+                    <div class="school-card-body">
+                        <div class="school-features">
+                            <div class="school-feature"><i class="fas fa-check"></i><span>試合を意識した実践的なトレーニング</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>ポジション別指導と戦術理解</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>公式戦・交流戦への参加機会</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>体力・俊敏性トレーニングも実施</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>週3回の練習（火・木・土）</span></div>
+                        </div>
+                        <div class="school-fee">
+                            <span class="school-fee-label">月会費</span>
+                            <span class="school-fee-amount">¥5,000</span>
+                            <span class="school-fee-unit">〜 / 月</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- エリートコース -->
+                <div class="school-card">
+                    <div class="school-card-header school-card-header--elite">
+                        <div class="school-badge-elite">🏆 上位コース</div>
+                        <div class="school-icon">🌟</div>
+                        <div class="school-name">エリートコース</div>
+                        <div class="school-grade">小学5〜6年生</div>
+                    </div>
+                    <div class="school-card-body">
+                        <div class="school-features">
+                            <div class="school-feature"><i class="fas fa-check"></i><span>中学・ジュニアユース進学を見据えた指導</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>高度な戦術・個人技術の向上</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>全国大会・遠征への参加機会</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>メンタルトレーニングも実施</span></div>
+                            <div class="school-feature"><i class="fas fa-check"></i><span>週3〜4回の練習</span></div>
+                        </div>
+                        <div class="school-fee">
+                            <span class="school-fee-label">月会費</span>
+                            <span class="school-fee-amount">¥6,000</span>
+                            <span class="school-fee-unit">〜 / 月</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align:center;margin-top:36px;padding:20px 24px;background:var(--navy-pale);border-radius:var(--radius);max-width:700px;margin-left:auto;margin-right:auto;">
+                <p style="font-size:0.88rem;color:var(--navy-dark);">🎯 <strong>サマーキャンプ（7月）・短期スクール（春休み・夏休み）</strong>も開催中！<br>会員以外の方も参加歓迎。詳細はお問い合わせください。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 会員の声 -->
+    <section class="voices section" id="voices" style="opacity:1;transform:translateY(0);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">VOICES</span>
+                <h2 class="section-title">会員の声</h2>
+            </div>
+            <div class="voices-grid">
+                <div class="voice-card">
+                    <div class="voice-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="voice-text">入団当初は人見知りだった息子が、クラブに通うようになって積極的になりました。試合で初めてゴールを決めた日、涙を流して喜んでいた姿が忘れられません。コーチの方々の指導がとても丁寧で、安心して預けられます。</p>
+                    <div class="voice-author">
+                        <div class="voice-avatar">👩</div>
+                        <div class="voice-author-info">
+                            <span class="voice-author-name">保護者 M.Kさん</span>
+                            <span class="voice-author-tag">小学3年生のお母さん / 入会2年目</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="voice-card">
+                    <div class="voice-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="voice-text">サッカーが大好きで、毎週の練習が楽しみでしょうがないです！コーチが個別にアドバイスをくれるので、苦手だったドリブルが上手くなりました。来年はエリートコースに挑戦したいと思っています！</p>
+                    <div class="voice-author">
+                        <div class="voice-avatar">👦</div>
+                        <div class="voice-author-info">
+                            <span class="voice-author-name">H.Tさん（本人）</span>
+                            <span class="voice-author-tag">小学4年生 / 入会3年目</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="voice-card">
+                    <div class="voice-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="voice-text">息子が中学でもサッカーを続けられているのはJunsSCのおかげです。試合の結果だけでなく「礼儀」や「感謝の気持ち」を教えてくれたことが本当にありがたかった。地域にこんなクラブがあって良かったと心から思います。</p>
+                    <div class="voice-author">
+                        <div class="voice-avatar">👨</div>
+                        <div class="voice-author-info">
+                            <span class="voice-author-name">保護者 T.Sさん</span>
+                            <span class="voice-author-tag">小学6年生のお父さん / 卒業生保護者</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お知らせ -->
+    <section class="news section" id="news" style="opacity:1;transform:translateY(0);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">NEWS</span>
+                <h2 class="section-title">お知らせ</h2>
+            </div>
+            <div class="news-list">
+                <article class="news-item">
+                    <span class="news-date">2025.03.15</span>
+                    <span class="news-tag news-tag--important">重要</span>
+                    <a href="#" class="news-title">2025年度 新入団選手募集のお知らせ</a>
+                </article>
+                <article class="news-item">
+                    <span class="news-date">2025.03.10</span>
+                    <span class="news-tag news-tag--result">試合結果</span>
+                    <a href="#" class="news-title">第○○回 江戸川区少年サッカー大会 準優勝！</a>
+                </article>
+                <article class="news-item">
+                    <span class="news-date">2025.03.01</span>
+                    <span class="news-tag news-tag--event">イベント</span>
+                    <a href="#" class="news-title">2025年 サマーキャンプ参加者募集開始（7月実施予定）</a>
+                </article>
+                <article class="news-item">
+                    <span class="news-date">2025.02.20</span>
+                    <span class="news-tag news-tag--info">お知らせ</span>
+                    <a href="#" class="news-title">スポンサー企業 株式会社○○様との契約締結のお知らせ</a>
+                </article>
+                <article class="news-item">
+                    <span class="news-date">2025.02.10</span>
+                    <span class="news-tag news-tag--event">イベント</span>
+                    <a href="#" class="news-title">親子サッカー教室を開催しました！（参加者30名）</a>
+                </article>
+            </div>
+            <div class="news-more">
+                <a href="#" class="btn btn-outline-dark">お知らせ一覧を見る <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 入団案内 -->
+    <section class="join section" id="join" style="opacity:1;transform:translateY(0);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">JOIN US</span>
+                <h2 class="section-title">入団案内</h2>
+            </div>
+            <div class="join-grid">
+                <div class="join-info">
+                    <h3 class="join-heading">一緒にサッカーを楽しもう！</h3>
+                    <p class="join-body">JunsSCでは随時新入団選手を募集しています。サッカー未経験でも大歓迎！まずは無料体験からお気軽にどうぞ。</p>
+                    <div class="join-table">
+                        <div class="join-row">
+                            <span class="join-label">対象</span>
+                            <span class="join-value">小学校1年生〜6年生（男女問わず）</span>
+                        </div>
+                        <div class="join-row">
+                            <span class="join-label">活動日</span>
+                            <span class="join-value">週3回（火・木・土曜日）</span>
+                        </div>
+                        <div class="join-row">
+                            <span class="join-label">活動時間</span>
+                            <span class="join-value">平日：17:00〜19:00 / 土曜：9:00〜12:00</span>
+                        </div>
+                        <div class="join-row">
+                            <span class="join-label">月会費</span>
+                            <span class="join-value">4,000円〜6,000円（コースにより異なる）</span>
+                        </div>
+                        <div class="join-row">
+                            <span class="join-label">入会金</span>
+                            <span class="join-value">5,000円（初回のみ）</span>
+                        </div>
+                        <div class="join-row">
+                            <span class="join-label">場所</span>
+                            <span class="join-value">東京都江戸川区内 各グラウンド</span>
+                        </div>
+                    </div>
+                    <div class="join-trial">
+                        <div class="trial-icon"><i class="fas fa-star"></i></div>
+                        <div class="trial-text">
+                            <strong>無料体験実施中！</strong>
+                            <span>まずはお気軽にお問い合わせください</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        <i class="fas fa-paper-plane"></i> 体験・入団のお問い合わせ
+                    </a>
+                </div>
+                <div class="join-steps">
+                    <h3 class="steps-heading">入団までの流れ</h3>
+                    <div class="step-list">
+                        <div class="step-item">
+                            <div class="step-num">01</div>
+                            <div class="step-content"><strong>お問い合わせ</strong><span>フォームまたはLINEにてご連絡ください</span></div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-num">02</div>
+                            <div class="step-content"><strong>無料体験参加</strong><span>実際に練習に参加してみましょう（何度でもOK）</span></div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-num">03</div>
+                            <div class="step-content"><strong>入団手続き</strong><span>書類の記入・会費の設定を行います</span></div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-num">04</div>
+                            <div class="step-content"><strong>練習スタート！</strong><span>ユニフォームを着て、一緒に頑張りましょう</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- スポンサーCTA -->
+    <section class="sponsor-cta">
+        <div class="container">
+            <div class="sponsor-cta-inner">
+                <div class="sponsor-cta-icon">🤝</div>
+                <div class="sponsor-cta-text">
+                    <h3>スポンサー企業を募集しています</h3>
+                    <p>江戸川区の子どもたちを支えるスポンサーとして、地域とともに成長しませんか？<br>企業の認知度アップ・地域貢献・CSR活動にご活用いただけます。</p>
+                </div>
+                <a href="sponsor.html" class="btn btn-primary">
+                    <i class="fas fa-handshake"></i> 詳しく見る
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- スケジュール -->
+    <section class="schedule section" id="schedule" style="opacity:1;transform:translateY(0);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">SCHEDULE</span>
+                <h2 class="section-title">年間スケジュール</h2>
+            </div>
+            <div class="schedule-grid">
+                <div class="schedule-item"><span class="sch-month">4月</span><span class="sch-event">新年度スタート・新入団歓迎会</span></div>
+                <div class="schedule-item"><span class="sch-month">5月</span><span class="sch-event">春季交流大会</span></div>
+                <div class="schedule-item"><span class="sch-month">6月</span><span class="sch-event">江戸川区長杯参加</span></div>
+                <div class="schedule-item sch-highlight"><span class="sch-month">7月</span><span class="sch-event">🏕️ サマーキャンプ（2泊3日）</span></div>
+                <div class="schedule-item"><span class="sch-month">8月</span><span class="sch-event">夏季短期スクール</span></div>
+                <div class="schedule-item"><span class="sch-month">9月</span><span class="sch-event">秋季大会・招待試合</span></div>
+                <div class="schedule-item sch-highlight"><span class="sch-month">10月</span><span class="sch-event">🏆 JunsCUP（招待大会）主催</span></div>
+                <div class="schedule-item"><span class="sch-month">11月</span><span class="sch-event">地区リーグ戦</span></div>
+                <div class="schedule-item"><span class="sch-month">12月</span><span class="sch-event">年末大会・クリスマス会</span></div>
+                <div class="schedule-item"><span class="sch-month">1月</span><span class="sch-event">冬季トレーニング強化期間</span></div>
+                <div class="schedule-item"><span class="sch-month">2月</span><span class="sch-event">春休み短期スクール参加者募集</span></div>
+                <div class="schedule-item sch-highlight"><span class="sch-month">3月</span><span class="sch-event">🎓 卒団式・6年生送り出し</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">CONTACT</span>
+                <h2 class="section-title">お問い合わせ</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>お気軽にご連絡ください</h3>
+                    <p>入団体験のお申し込み、スポンサーに関するご相談、その他ご質問はこちらから。</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="method-detail"><strong>メール</strong><span>info@junssc.example.com</span></div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon" style="background:#06C755"><i class="fab fa-line"></i></div>
+                            <div class="method-detail"><strong>LINE公式アカウント</strong><span>@junssc（24時間受付）</span></div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon" style="background:#E1306C"><i class="fab fa-instagram"></i></div>
+                            <div class="method-detail"><strong>Instagram</strong><span>@junssc_official</span></div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">お名前 <span class="required">必須</span></label>
+                        <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">メールアドレス <span class="required">必須</span></label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="inquiry-type">お問い合わせ種別</label>
+                        <select id="inquiry-type" name="inquiry-type">
+                            <option value="">選択してください</option>
+                            <option value="trial">無料体験・入団について</option>
+                            <option value="sponsor">スポンサーについて</option>
+                            <option value="event">イベント・大会について</option>
+                            <option value="other">その他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">メッセージ <span class="required">必須</span></label>
+                        <textarea id="message" name="message" rows="5" placeholder="ご質問やご要望をご記入ください" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> 送信する
+                    </button>
+                    <div class="form-note">※このフォームはデモです。実際のお問い合わせはメールまたはLINEにてお願いします。</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/emblem.png" alt="JunsSC" class="footer-logo-emblem">
+                        <div>
+                            <span class="footer-logo-main">JunsSC</span>
+                            <span class="footer-logo-sub">ジュンズサッカークラブ</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">東京都江戸川区の少年サッカークラブ。<br>2010年設立。サッカーを通じて子どもたちの夢を育てます。</p>
+                    <div class="footer-sns">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="X（Twitter）"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="LINE"><i class="fab fa-line"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <nav class="footer-nav">
+                    <div class="footer-nav-col">
+                        <h4>クラブ情報</h4>
+                        <ul>
+                            <li><a href="#about">クラブについて</a></li>
+                            <li><a href="#greeting">代表挨拶</a></li>
+                            <li><a href="#staff">スタッフ紹介</a></li>
+                            <li><a href="#news">お知らせ</a></li>
+                            <li><a href="#schedule">年間スケジュール</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-col">
+                        <h4>入団・スクール</h4>
+                        <ul>
+                            <li><a href="#school">スクール紹介</a></li>
+                            <li><a href="#join">入団案内</a></li>
+                            <li><a href="#join">無料体験申込</a></li>
+                            <li><a href="#voices">会員の声</a></li>
+                            <li><a href="#contact">お問い合わせ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-col">
+                        <h4>サポート</h4>
+                        <ul>
+                            <li><a href="sponsor.html">スポンサー募集</a></li>
+                            <li><a href="sponsor.html#plans">スポンサープラン</a></li>
+                            <li><a href="#contact">ご相談・お問い合わせ</a></li>
+                            <li><a href="sales-guide.html" style="color:rgba(255,255,255,0.3);font-size:0.78rem;">🔒 指導者向け営業ガイド</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 JunsSC（ジュンズサッカークラブ）All Rights Reserved.</p>
+                <p class="footer-address"><i class="fas fa-map-marker-alt"></i> 東京都江戸川区</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- トップへ戻るボタン -->
+    <button class="back-to-top" id="backToTop" aria-label="トップへ戻る" style="transform:translateY(0);">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
